@@ -16,7 +16,7 @@ There is no known source code for gPSP-J, so that fork will have to be orphaned.
 
 ## gPSP forks review
 
-[http://wololo.net/talk/viewtopic.php?f=17&t=2101&start=10#p37302 RyanO]
+* http://wololo.net/talk/viewtopic.php?f=17&t=2101&start=10#p37302 RyanO
 
 Sorry to bump an old thread, but I've been doing some gpSP tests recently and if anyone is interested in the 'best' version out there for PSP it's hands down gpSPmod specifically this version - gpSPmod20090720 (7-20-2009). 
 
